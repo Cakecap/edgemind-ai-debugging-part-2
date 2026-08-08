@@ -1,0 +1,2 @@
+1. python3 -m pip install -r requirements.txt
+2. python3 -m streamlit run jkr_site_observation_bugged_original.py
